@@ -1,0 +1,10 @@
+section=main
+listen_port=1234 set=1
+target=1.2.3.4:51820 set=1
+key=secret set=1
+source_if= set=0
+static_bindings=a:1:2,b:3:4 set=1
+max_clients=10 idle_timeout=300000 in_timeout=7000 max_dummy=4
+fwmark=16 allow_clean=1 verbose=4
+masking=(none) set=0
+log_file= set=0 log_timestamps=-1 resolve_interval=0

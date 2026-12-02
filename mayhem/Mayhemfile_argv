@@ -1,0 +1,9 @@
+project: savantenvs/wg-obfuscator
+target: argv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/argv/testsuite
+cmds:
+  - cmd: /mayhem/argv_afl @@
+    afl: true
+    timeout: 5
