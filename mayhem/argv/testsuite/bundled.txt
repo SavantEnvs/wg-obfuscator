@@ -1,0 +1,11 @@
+-p1
+-ek
+key
+-aSTUN
+-vTRACE
+-Ttrue
+-LLOG
+-R3
+-d5
+-l9
+-isrc
